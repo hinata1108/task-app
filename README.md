@@ -1,9 +1,15 @@
 # React + TypeScript + Vite
 
-## タスク管理アプリ
+# タスク管理アプリ
+  タスクを管理するためのアプリです
 
-# 技術スタック
-- フロントエンド:mantine
+
+# ライブラリ
+- mantine
+- TanStack Query
+- Day.js
+- Zod
+- React Hook Form
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
